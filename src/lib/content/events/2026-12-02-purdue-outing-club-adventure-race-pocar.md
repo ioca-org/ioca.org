@@ -7,5 +7,6 @@ description: >-
   held every year over Martin Luther King Jr. Day weekend in Southern Indiana.
 host: Purdue Outing Club
 showOnHomepage: true
-externalLink: purdueoutingclub.com/pocar
+externalLink: https://www.purdueoutingclub.com/pocar
+notAfter: 2027-01-18
 ---
